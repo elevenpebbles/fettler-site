@@ -10,3 +10,9 @@ h3 { font-size: 1rem; margin: 1.5rem 0 .25rem; }
 p, ul, ol { margin: .5rem 0; }
 .quiet { color: var(--quiet); }
 a { color: var(--link); }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .94rem; line-height: 1.4; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); }
+td + td, th + th { padding-right: 0; }
+td:nth-child(2), th:nth-child(2) { padding-right: .75rem; }
+tbody th { font-weight: 500; }
+tr:first-child th { font-weight: 600; }

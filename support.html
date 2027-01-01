@@ -22,13 +22,46 @@
 <li>Pick an app, then click <b>Record shortcut</b>.</li>
 <li>Press the keys you want, such as control+option+T.</li>
 </ol>
-<p>Turn on <b>Press again to go back</b> if you'd like the same shortcut to put the app away and return you to the last one.</p>
+<p>Turn on <b>Press again to go back</b> if you'd like the same shortcut to put the app away and return you to the last one. This needs the full version.</p>
 
 <h3>Centre the cursor</h3>
 <p>Choose <b>Centre Cursor</b> and record a shortcut. Press it to move the cursor to the centre of its monitor. Press it again to move to the next monitor.</p>
 
 <h3>Highlight the cursor</h3>
-<p>Choose <b>Cursor Highlight</b> and turn on <b>Show highlight</b>. You can change its style, colour, size and opacity, and record a shortcut to turn it on and off.</p>
+<p>Choose <b>Cursor Highlight</b> and turn on <b>Show highlight</b>. You can also record a shortcut to turn it on and off. With the full version, you can change its style, colour, size and opacity.</p>
+
+<h3>Move and resize windows</h3>
+<p>This needs the full version. Fettler moves windows through Apple's Shortcuts app, which comes with your Mac, so there's a short setup to do once:</p>
+<ol>
+<li>In Settings, choose <b>Windows</b>, then click <b>Set Up</b>.</li>
+<li>If macOS asks whether Fettler can control Shortcuts Events, click <b>Allow</b>.</li>
+<li>The Shortcuts app opens. Click <b>Add Shortcut</b>, and Fettler does the rest.</li>
+</ol>
+<p>Then record a shortcut for each position you want, such as the left half of the screen or the next monitor. They act on the window you're using.</p>
+<p>To choose your own size, record a shortcut for <b>Draw to Size</b>. Press it, then drag a rectangle where you want the window. Press escape to cancel.</p>
+
+<h2 id="full-version">The full version</h2>
+<p>Fettler is free to use for as long as you like. Buying the full version once unlocks the rest. It isn't a subscription.</p>
+<table>
+<tr><th></th><th>Free</th><th>Full version</th></tr>
+<tr><th>App shortcuts</th><td>3 apps</td><td>Unlimited</td></tr>
+<tr><th>Press again to go back</th><td>No</td><td>Yes</td></tr>
+<tr><th>Centre the cursor</th><td>Yes</td><td>Yes</td></tr>
+<tr><th>Cursor highlight</th><td>Standard ring</td><td>Your choice of style, colour, size and opacity</td></tr>
+<tr><th>Move and resize windows</th><td>No</td><td>Yes</td></tr>
+</table>
+
+<h3>How do I buy it?</h3>
+<p>In Settings &gt; General, click <b>Unlock</b>. Payment goes through the App Store.</p>
+
+<h3>I've already bought it, but Fettler is locked</h3>
+<p>In Settings &gt; General, click <b>Restore Purchases</b>. Make sure this Mac's App Store is signed in to the Apple Account you bought it with.</p>
+
+<h3>Can my family use it?</h3>
+<p>Yes, if you use Apple's Family Sharing and share your purchases.</p>
+
+<h3>Can I get a refund?</h3>
+<p>Apple handles refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Fettler goes back to the free version, and your settings are kept in case you buy it again.</p>
 
 <h2>Common questions</h2>
 
@@ -44,11 +77,22 @@
 <h3>It says an app can't be found</h3>
 <p>The app has probably been deleted. Reinstall it, or remove it from the list.</p>
 
+<h3>My windows don't move</h3>
+<p>Open Settings &gt; Windows. If something needs fixing, the box at the top says what to do:</p>
+<ul>
+<li><b>The shortcut is missing:</b> it was deleted or renamed in the Shortcuts app. Click <b>Add It Again</b>.</li>
+<li><b>Fettler isn't allowed to use Shortcuts:</b> in System Settings &gt; Privacy &amp; Security &gt; Automation, turn on <b>Shortcuts Events</b> under Fettler.</li>
+</ul>
+<p>Fettler can't move a window that's in full screen, and some apps limit how small or large their windows can be. The first move after a while can also take a little longer.</p>
+
+<h3>It says Shortcuts has stopped responding</h3>
+<p>Open Activity Monitor, quit every process called <b>Shortcuts Events</b>, then try again.</p>
+
 <h3>How do I change or remove a shortcut?</h3>
 <p>Click the shortcut in Settings, then press a new one. Press delete to clear it, or escape to leave it as it was.</p>
 
 <h3>How do I uninstall Fettler?</h3>
-<p>Turn off <b>Open Fettler at login</b> in Settings &gt; General. Then choose <b>Quit Fettler</b> from its menu and move the app to the Trash.</p>
+<p>Turn off <b>Open Fettler at login</b> in Settings &gt; General. Then choose <b>Quit Fettler</b> from its menu and move the app to the Trash. If you set up window management, you can also delete <b>Fettler Move Window</b> from the Shortcuts app.</p>
 </main>
 </body>
 </html>
